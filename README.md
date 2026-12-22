@@ -12,8 +12,6 @@ Repository: `GSEVS-GalacticShrine-Terminal`
 
 Terminal utilities for GSEVS command-line applications.
 
-**Status:** Pending GSEVS transfer. Source has not been published.
-
 **Project credit:** ⋞Galactic-Shrine⋟.
 
 ## Documentation

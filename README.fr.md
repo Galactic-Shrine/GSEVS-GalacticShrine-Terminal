@@ -12,8 +12,6 @@ Dépôt : `GSEVS-GalacticShrine-Terminal`
 
 Utilitaires de terminal pour les applications GSEVS en ligne de commande.
 
-**Statut :** En préparation pour le transfert GSEVS. Sources non publiées.
-
 **Crédit du projet :** ⋞Galactic-Shrine⋟.
 
 ## Documentation
